@@ -1,0 +1,11 @@
+Veyra USB Buffered FG - experimental
+Activo por defecto solo para captura fisica y FG del grafo (no proveedores de presentacion).
+Corrige PTS dentro de una ventana limitada, tolera marcas de discontinuidad breves y añade
+un periodo de entrada a la fase de presentacion existente. No crea una cola de captura nueva.
+Conserva limites de GPU, cambios de escena y reinicios por interrupciones largas.
+Puede aumentar latencia, causar desincronizacion de audio o perder cuadros si la cola se llena.
+Para desactivar: en CMD ejecutar set VEYRA_USB_BUFFER_OFF=1 antes de iniciar Veyra.
+Compilacion: usar scripts/build.ps1 con -Root y -Preset x64-release; requiere MSVC 2022,
+CMake y dependencias del proyecto (consultar CMakeLists.txt y scripts/build.ps1).
+No compilado ni probado en Windows. No se garantiza 60 FPS.
+Archivo modificado: src/engine/EngineController.cpp.
