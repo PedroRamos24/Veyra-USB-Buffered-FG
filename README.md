@@ -61,27 +61,41 @@ not a replacement for high-quality capture hardware.
 **Original project:**
 [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
 
+## Test Environment & Capture Configuration
 
-## Capture Card Compatibility
+This modification was tested under the following conditions:
 
-This modification was tested using a generic USB 2.0 capture card with the following configuration:
-
-- **Video input device:** USB2 Video
-- **Resolution:** 1920 × 1080
-- **Input frame rate:** 30 FPS
-- **Pixel format:** MJPEG Progressive
 - **GPU:** NVIDIA GeForce RTX 5070 Ti
 - **Video source:** Nintendo Switch 2
+- **Capture device:** Generic USB 2.0 capture card
+- **Video input device:** USB2 Video
+- **Input resolution:** 1920 × 1080 (1080p)
+- **Input frame rate:** 30 FPS
+- **Pixel format:** MJPEG Progressive
+- **Target output resolution:** 2560 × 1440 (1440p)
+- **Target output frame rate:** 60 FPS
 
 <div align="center">
   <img src="assets/comparison/capture1.png" alt="Generic USB capture card configuration" width="650">
 </div>
 
-Although Veyra marks this pixel format as "not recommended", the modified version allows frame generation to operate even when irregular input warnings are detected.
+### Target experience
 
-This modification does not eliminate input irregularities or hardware limitations. Instead, it increases frame generation tolerance to inconsistent frame arrival intervals.
+The goal is to achieve a 1440p 60 FPS gaming experience
+from a 1080p 30 FPS capture source.
 
+- **Resolution upscaling (1080p → 1440p):** Uses Veyra's
+  original Super Resolution capabilities, which remain unmodified.
+- **Frame generation (30 FPS → 60 FPS):** Modified to improve
+  tolerance to irregular frame arrival intervals.
 
+Although Veyra marks the selected pixel format as "not
+recommended", this modification allows frame generation
+to continue despite irregular input warnings under the
+tested conditions.
+
+Results may vary depending on the capture device,
+frame generation backend and input stability.
 
 ## Before & After Comparison
 
@@ -106,17 +120,6 @@ Frame generation continues despite the irregular input warning.
 https://github.com/user-attachments/assets/6a2a9170-9cde-4462-bb7a-3db56c48f92f
 
 > The irregular input warning remains visible in the modified version. However, frame generation continues to operate despite inconsistent frame arrival intervals under the tested conditions.
-
-### Test environment
-
-- GPU: NVIDIA GeForce RTX 5070 Ti
-- Source: Nintendo Switch 2
-- Capture device: Generic USB 2.0 capture card
-- Input frame rate: 30 FPS
-- Target output frame rate: 60 FPS
-
-Results may vary depending on the capture device,
-frame generation backend and input stability.
 
 ## Should you upgrade your capture card?
 
