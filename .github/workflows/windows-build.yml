@@ -139,7 +139,12 @@ jobs:
 
       - name: Configure (preset x64-release)
         run: |
+          $cudaHeader = Get-ChildItem -Path C:\sdk-src -Filter cuda.h -Recurse -File | Select-Object -First 1
+          if (-not $cudaHeader) { throw 'CUDA driver header cuda.h not found in staged SDK sources' }
+          $cudaInclude = $cudaHeader.Directory.FullName
+          Write-Host "CUDA driver include: $cudaInclude"
           cmake --preset x64-release -B C:\b `
+            "-DVEYRA_CUDA_DRIVER_INCLUDE_DIR=$cudaInclude" `
             -DVEYRA_BUILD_QML_UI=ON `
             -DVEYRA_ENABLE_EXPERIMENTAL_DLSSNR=ON `
             "-DVEYRA_DLSS_SDK_ROOT=$((Resolve-Path third_party_local/nvidia/DLSS_SDK_310.7.0).Path)" `
