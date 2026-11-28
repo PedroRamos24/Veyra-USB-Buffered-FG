@@ -30,8 +30,8 @@ Based on Veyra 2.2.1
 
 Veyra – USB Compatibility Edition is an unofficial modification
 of Veyra designed to improve frame generation compatibility with
-generic and budget-friendly capture cards, particularly those
-that produce irregular frame pacing.
+capture cards and video sources that experience irregular frame
+pacing, regardless of their brand or price range.
 
 This project is not intended to replace the original Veyra
 application, but rather to make its video enhancement capabilities
@@ -40,23 +40,27 @@ more accessible to users who:
 - Cannot currently afford a high-end capture card.
 - Are satisfied with the performance of a generic or budget-friendly
   capture card.
+- Experience occasional or persistent frame pacing issues with
+  their existing capture card, regardless of its quality or price.
 - Want to experience frame generation and resolution upscaling
-  before deciding whether to invest in a better capture card.
+  before deciding whether to invest in better capture hardware.
 
 A capture card capable of delivering 1080p at 30 FPS with reasonably
 low latency may already be sufficient to enjoy gameplay upscaled
 to 1440p with frame generation targeting 60 FPS.
 
-However, a high-quality capture card, such as those offered by
-Elgato, may provide more consistent frame pacing, lower capture
-latency and better overall image quality.
+However, a high-quality capture card may provide more consistent
+frame pacing, lower capture latency and better overall image quality.
 
-If you enjoy the experience provided by this modification and
-want to achieve better performance, upgrading your capture card
-and using the original Veyra application is recommended.
+If your capture card delivers stable frame pacing, using the
+original Veyra application is recommended.
 
-The goal of this project is to provide an accessible alternative,
-not a replacement for high-quality capture hardware.
+This modification does not repair hardware defects or eliminate
+capture device limitations. Instead, it provides greater tolerance
+to irregular frame delivery.
+
+The goal of this project is to provide an accessible and flexible
+alternative for users experiencing unstable video input.
 
 **Original project:**
 [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
